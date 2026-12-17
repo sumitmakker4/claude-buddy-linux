@@ -35,7 +35,7 @@ Drag the buddy to move it; its position, avatar and size are remembered.
 Requires Python 3 with GTK 3 (`python3-gi`), `jq` and `curl`, which most Ubuntu/Debian/Fedora desktops already have.
 
 ```bash
-git clone https://github.com/sumitmakker/claude-buddy-linux.git
+git clone https://github.com/sumitmakker4/claude-buddy-linux.git
 cd claude-buddy-linux
 ./install.sh
 ```
